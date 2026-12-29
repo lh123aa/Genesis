@@ -1,6 +1,6 @@
 # Project Genesis
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: PolyForm NC 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-yellow.svg)](LICENSE)
 
 > **个人 AI Agent 编排系统** - 协调多个 AI Agent 执行复杂开发任务的监控仪表盘。
 
@@ -198,7 +198,7 @@ packages/
 
 ## 📝 许可证
 
-本项目基于 MIT 许可证 - 查看 [LICENSE](./LICENSE) 了解更多。
+本项目基于 PolyForm Noncommercial 1.0.0 许可证（仅限非商业使用；任何商业用途需另行取得作者书面授权） - 查看 [LICENSE](./LICENSE) 了解更多。
 
 ---
 
